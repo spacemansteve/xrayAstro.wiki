@@ -6,5 +6,5 @@ Our guide to timing analysis (or any other analysis) is the wonderful book [Hand
 
 Section 5.5 provides several cautionary notes.  If our telescope didn't evenly sample the lightcurve, we shouldn't use a Fourier transform.  For the eclipsing binary systems we'll look at this shouldn't be an issue.  Some periodic sources have sharp transitions from bright to dim.  This will likely be true for eclipsing binary systems.  For these kind of systems, it is easier to detect the periodic behavior.  For other sources, the transition from bright to dim might be more gradual and harder to see.  
 
-
+Astronomers occasionally hold "X-ray Astronomy School".  Their notes on timing analysis are [available](http://cxc.harvard.edu/xrayschool/analysis/mnowak_example_II.pdf).
 
