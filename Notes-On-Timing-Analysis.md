@@ -8,3 +8,12 @@ Section 5.5 provides several cautionary notes.  If our telescope didn't evenly s
 
 Astronomers occasionally hold "X-ray Astronomy School".  Their notes on timing analysis are [available](http://cxc.harvard.edu/xrayschool/analysis/mnowak_example_II.pdf).
 
+We need to test our lightcurve data with a good X-ray binary source.  Here's a [presentation](http://www-astro.physics.ox.ac.uk/~podsi/lec_c1_4_c.pdf) that has information useful info:
+
+| Source Name     |   Period In Seconds  |
+|-----------------|:--------------------:|
+|LMC X-4 | 13.5 |
+|Vela X-1 | 283 |
+|V725 Tau | 104 |
+
+
