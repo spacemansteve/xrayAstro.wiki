@@ -16,4 +16,5 @@ We need to test our lightcurve code with good X-ray binary sources.  There's a [
 |Vela X-1 | 283 |
 |V725 Tau | 104 |
 
+Observation 8242 in Chandra's data archive covers V725 Tau. I'll try to create a folded lightcurve with that event file.
 
