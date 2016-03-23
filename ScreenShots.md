@@ -1,4 +1,5 @@
 
-Here are some screen shots from the application.  First, the image it creates:
+Here are some screen shots from the showing the image, spectrum and lightcurve from the application:
 
-![SNR Cas-A](https://docs.google.com/document/d/1xYGfFFgZhmTWD7DROVEwJga8CJiD6Yrdv0ypcyVq9GM/pub)
+[Image](https://docs.google.com/document/d/1xYGfFFgZhmTWD7DROVEwJga8CJiD6Yrdv0ypcyVq9GM/edit)
+
